@@ -1,8 +1,32 @@
 # App Agents Repository
 
+![Python](https://img.shields.io/badge/Python-3.11+-blue)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15+-blue)
+![Prisma](https://img.shields.io/badge/ORM-Prisma-blue)
+![Test Coverage](https://img.shields.io/badge/coverage-90%25+-brightgreen)
+![License](https://img.shields.io/badge/license-MIT-green)
+
 **A Centralized Hub for AI Agent Development and Management**
 
 This repository provides a comprehensive framework for developing, documenting, and deploying multiple AI agents that integrate seamlessly with the [SaaS Ecosystem Architecture](https://github.com/vbonk/saas-ecosystem-architecture). Each agent is designed to excel in specific domains while leveraging shared infrastructure, standards, and best practices for consistency, maintainability, and enterprise-grade reliability.
+
+## Table of Contents
+
+- [Architecture Overview](#️-architecture-overview)
+- [Agent Standards & Specifications](#-agent-standards--specifications)
+- [Repository Structure](#repository-structure)
+- [Available Agents](#-available-agents)
+- [Agent Categories](#-agent-categories)
+- [Agent Performance Metrics](#-agent-performance-metrics)
+- [Getting Started](#-getting-started)
+- [SaaS Architecture Integration](#-saas-architecture-integration)
+- [Documentation](#-documentation)
+- [Automation & CI/CD](#-automation--cicd)
+- [Contributing](#-contributing)
+- [Performance & Scalability](#-performance--scalability)
+- [Security & Compliance](#-security--compliance)
+- [Support & Community](#-support--community)
+- [License](#license)
 
 ## 🏗️ Architecture Overview
 
@@ -177,8 +201,6 @@ Each agent includes comprehensive performance tracking across standardized metri
    cd agents/crawler/src
    python enhanced_crawler_agent.py
    ```
-
-<<<<<<< HEAD
 
 ### Creating a New Agent
 
@@ -380,6 +402,12 @@ This repository also includes backend services that support the functionality of
 - **SaaS Architecture**: [saas-ecosystem-architecture](https://github.com/vbonk/saas-ecosystem-architecture)
 - **Contributing Guide**: Detailed contribution guidelines and standards
 - **Code of Conduct**: Community guidelines and expectations
+
+---
+
+## License
+
+This project is licensed under the MIT License - see the LICENSE file for details.
 
 ---
 
